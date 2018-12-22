@@ -15,4 +15,4 @@ For example you want to shoot when Spineboy is walking, because “walk” anima
 
 > Note: If you have an Spine animation that’s jump’s in the air, like Spineboy, make sure the actor jumps with it, that’s why we set the y-speed.
 
-Next -> Lesson 5: Flip Spine animation on x or y
+[Next -> Lesson 5: Flip Spine animation on x or y](https://github.com/byrobingames/spinehaxe/wiki/Lesson-5:-Flip-Spine-animation-on-x-or-y)
