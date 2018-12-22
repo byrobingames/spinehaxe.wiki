@@ -32,4 +32,4 @@ Do this for every spineskeleton you have.
 9- Test Scene and Spineboy will be there.<br/>
 ![spineboy](https://byrobingames.github.io/img/spinehaxe/wiki/spineboy-116x150.png)
 
-Next -> Lesson 2: Center Spine Skeleton on Actor Type
+[Next -> Lesson 2: Center Spine Skeleton on Actor Type](https://github.com/byrobingames/spinehaxe/wiki/Lesson-2:-Center-SpineSkeleton-on-Actor-type)
