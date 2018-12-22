@@ -1,5 +1,3 @@
-Welcome to the spinehaxe wiki for Stencyl!
-
 ### Blocks:
 ***
 Create an new Spine Object
