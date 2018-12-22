@@ -18,4 +18,4 @@ Now that we have Spineboy in the scene, let it center the Actor Type so we can u
 5- If you test the scene, you will see that SpineBoy is in center of the Actor Type.<br/>
 ![spinecenter](https://byrobingames.github.io/img/spinehaxe/wiki/spinecenter-125x150.png)
 
-Next -> Lesson 3: Set animation mix.
+[Next -> Lesson 3: Set animation mix.](https://github.com/byrobingames/spinehaxe/wiki/Lesson-3:-Set-animation-mix)
