@@ -6,7 +6,7 @@
 ![createnewspine](https://byrobingames.github.io/img/spinehaxe/spineblocks/createnewspine.png)
 
 Create an new Anything Attribute for the Spine and enter the asset name of the spine, name should be the same as the files(Atlas,json,skel,png). Scale the spine between 0 and 3.<br/>
-Lesson 1
+[Lesson 1](https://github.com/byrobingames/spinehaxe/wiki/Lesson-1:-Create-Spine-Skeleton-on-Actor-Type)
 
 > Note: Put the files in the extras folder, if you want to put them in a separate folder, make sure you called the folder the same as the asset.
 
@@ -17,7 +17,7 @@ Lesson 1
 
 Set the Spines Root bone on X and Y, needs to center Spine on Actor.<br/>
 See SpineViewer to get the RootBone X,Y for your Spine.<br/>
-Lesson 2
+[Lesson 2](https://github.com/byrobingames/spinehaxe/wiki/Lesson-2:-Center-SpineSkeleton-on-Actor-type)
 ***
 **Set Skin**
 
@@ -38,14 +38,14 @@ Get Spine current Skin name<br/>
 
 Sets the Animation mix from animation name, to animation name, with duration, for the created Spine attribute.<br/>
 Crossfade animation in next animation over time.<br/>
-Lesson 3
+[Lesson 3](https://github.com/byrobingames/spinehaxe/wiki/Lesson-3:-Set-animation-mix)
 ***
 **Set Animation**
 
 ![setanimation](https://byrobingames.github.io/img/spinehaxe/spineblocks/setanimation.png)
 
 Set/switch to the animation in tracknr with name, with or without repeat(loop), for the created Spine attribute.<br/>
-Lesson 4
+[Lesson 4](https://github.com/byrobingames/spinehaxe/wiki/Lesson-4:-Set-Add-Animation)
 ***
 **Add Animation**
 
@@ -53,7 +53,7 @@ Lesson 4
 
 Add Animation in tracknr with name, with or without repeat(loop), with an delay of time, for the created Spine attribute.<br/>
 Add after Set Animation without of with repeat.<br/>
-Lesson 4
+[Lesson 4](https://github.com/byrobingames/spinehaxe/wiki/Lesson-4:-Set-Add-Animation)
 ***
 **Clear TrackNummer**
 
@@ -90,14 +90,14 @@ Set Animation Speed, for the created Spine attribute.
 ![setflipxy](https://byrobingames.github.io/img/spinehaxe/spineblocks/setflipxy.png)
 
 Flip the animation 180 degrees on X or Y if true, if false default look, for the created Spine attribute.<br/>
-Lesson 5
+[Lesson 5](https://github.com/byrobingames/spinehaxe/wiki/Lesson-5:-Flip-Spine-animation-on-x-or-y)
 ***
 **Boolean isFlip**
 
 ![isflipboolean](https://byrobingames.github.io/img/spinehaxe/spineblocks/isflipboolean.png)
 
 Return True if created Spine attribute is flip on X or Y, if false Spine is not fliped.<br/>
-Lesson 5
+[Lesson 5](https://github.com/byrobingames/spinehaxe/wiki/Lesson-5:-Flip-Spine-animation-on-x-or-y)
 ***
 **When Animation Listener**
 
