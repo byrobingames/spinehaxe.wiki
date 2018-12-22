@@ -9,4 +9,4 @@ If you set this like 10 seconds it will take 10 seconds to fade to the jump anim
 
 I advise to play with it to learn more about.
 
-Next -> Lesson 4: Switch Animation
+[Next -> Lesson 4: Switch Animation](https://github.com/byrobingames/spinehaxe/wiki/Lesson-4:-Set-Add-Animation)
